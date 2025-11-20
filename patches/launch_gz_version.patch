@@ -1,0 +1,11 @@
+--- a/src/vrx/vrx_gz/src/vrx_gz/launch.py
++++ b/src/vrx/vrx_gz/src/vrx_gz/launch.py
+@@ -143,7 +143,7 @@ def simulation(world_name, headless=False, paused=False, extra_gz_args=''):
+     gz_sim = IncludeLaunchDescription(
+         PythonLaunchDescriptionSource([os.path.join(
+             get_package_share_directory('ros_gz_sim'), 'launch'),
+             '/gz_sim.launch.py']),
+-        launch_arguments={'gz_args': ' '.join(gz_args)}.items())
++        launch_arguments={'gz_args': ' '.join(gz_args), 'gz_version': '7'}.items())
+ 
+     # monitor_sim is a helper node that echoes simulation state

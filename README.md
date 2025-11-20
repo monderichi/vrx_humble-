@@ -9,7 +9,35 @@ This repository contains setup instructions and configuration files for running 
 - **Platform**: Ubuntu 22.04
 - **Robot**: WAM-V Unmanned Surface Vehicle (USV)
 
-## Prerequisites
+## Quick Start (Easiest Method)
+
+For the fastest setup, use the automated script:
+
+```bash
+# Clone this repository
+git clone https://github.com/monderichi/vrx_humble-.git
+cd vrx_humble-
+
+# Run the quick setup script (installs everything)
+./quick_setup.sh
+```
+
+That's it! The script will:
+- Create the workspace
+- Clone VRX and ros_gz repositories
+- Apply all necessary fixes
+- Install dependencies
+- Build everything
+
+Skip to **"Running the Simulation"** section after the script completes.
+
+---
+
+## Manual Installation (Advanced)
+
+If you prefer to set up manually or understand each step:
+
+### Prerequisites
 
 - Ubuntu 22.04
 - ROS 2 Humble installed
